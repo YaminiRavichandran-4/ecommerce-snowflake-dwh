@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+pipeline.log
+data/sample/*.csv
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
